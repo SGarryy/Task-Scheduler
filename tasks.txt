@@ -1,0 +1,10 @@
+101,DiskCleanup,2,5,50,0
+102,ChromeTab,6,5,35,2
+103,LogRotate,3,3,45,3
+104,VideoCall,7,4,30,5
+105,SensorSync,9,3,15,7
+106,IndexFiles,1,6,60,9
+107,ShellInput,5,3,40,11
+108,Heartbeat,10,2,16,14
+109,AutoSave,4,2,55,16
+110,AudioStream,8,4,38,18
